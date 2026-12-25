@@ -1,1 +1,51 @@
+name: Update CISA KEV & EPSS
 
+on:
+  schedule:
+    # 14:00 UTC = 21:00 WIB (tanggal UTC dan WIB sama)
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run tracker script
+        run: python scripts/update_tracker.py
+
+      - name: Commit and push if changed
+        env:
+          GIT_USER_NAME: ${{ secrets.GIT_USER_NAME }}
+          GIT_USER_EMAIL: ${{ secrets.GIT_USER_EMAIL }}
+        run: |
+          if [ -z "$GIT_USER_NAME" ] || [ -z "$GIT_USER_EMAIL" ]; then
+            echo "Secret GIT_USER_NAME atau GIT_USER_EMAIL belum di-set."
+            exit 1
+          fi
+
+          git add data/ README.md
+          if git diff --cached --quiet; then
+            echo "Tidak ada diff baru untuk di-commit."
+            exit 0
+          fi
+
+          MSG="$(cat /tmp/commit_msg.txt 2>/dev/null || echo 'data(intel): refresh KEV & EPSS snapshot')"
+          if [ -z "$MSG" ]; then
+            MSG="data(intel): refresh KEV & EPSS snapshot"
+          fi
+
+          git config user.name "$GIT_USER_NAME"
+          git config user.email "$GIT_USER_EMAIL"
+          git commit -m "$MSG"
+          git push
