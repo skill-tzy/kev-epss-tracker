@@ -1,0 +1,69 @@
+{
+  "updated_wib": "2026-12-25 09:27",
+  "catalog_version": "2026.12.23",
+  "total_kev": 1867,
+  "new_cves_count": 1867,
+  "epss_changed_count": 0,
+  "latest_5": [
+    {
+      "cve_id": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "known_ransomware": "Unknown",
+      "epss": 0.74634,
+      "percentile": 0.99518,
+      "epss_date": "2026-12-24"
+    },
+    {
+      "cve_id": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "known_ransomware": "Unknown",
+      "epss": 0.01404,
+      "percentile": 0.74183,
+      "epss_date": "2026-12-24"
+    },
+    {
+      "cve_id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "known_ransomware": "Unknown",
+      "epss": 0.01172,
+      "percentile": 0.69279,
+      "epss_date": "2026-12-24"
+    },
+    {
+      "cve_id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "known_ransomware": "Unknown",
+      "epss": 0.00868,
+      "percentile": 0.60734,
+      "epss_date": "2026-12-24"
+    },
+    {
+      "cve_id": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "known_ransomware": "Unknown",
+      "epss": 0.02836,
+      "percentile": 0.87455,
+      "epss_date": "2026-12-24"
+    }
+  ]
+}
