@@ -2,15 +2,15 @@
 
 Automated daily snapshot combining the [CISA Known Exploited Vulnerabilities (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) catalog with [FIRST EPSS](https://www.first.org/epss/) exploitation probability scores.
 
-> Last updated: **2026-12-25 09:27 WIB** | KEV Catalog Version: `2026.12.23` (released `2026-12-23T17:48:01.4745Z`)
+> Last updated: **2026-12-26 02:29 WIB** | KEV Catalog Version: `2026.12.23` (released `2026-12-23T17:48:01.4745Z`)
 
 ## Snapshot Summary
 
 | Metric | Value |
 | --- | --- |
 | Total KEV CVEs | **1867** |
-| New KEV CVEs (vs previous run) | **1867** |
-| EPSS Score Changes (>= 0.0001) | **0** |
+| New KEV CVEs (vs previous run) | **0** |
+| EPSS Score Changes (>= 0.0001) | **26** |
 | Known Ransomware Campaign Use | **366** |
 | High EPSS (>= 0.50) | **975** |
 
@@ -18,14 +18,14 @@ Automated daily snapshot combining the [CISA Known Exploited Vulnerabilities (KE
 
 | CVE ID | Vendor / Product | Date Added | EPSS | Percentile | Ransomware |
 | --- | --- | --- | --- | --- | --- |
-| `CVE-2026-125615` | Six Apart / Movable Type | 2026-12-23 | 0.74634 | 99.52% | Unknown |
-| `CVE-2026-156441` | Quantum / CatDV | 2026-12-23 | 0.01404 | 74.18% | Unknown |
-| `CVE-2026-144980` | Six Apart / Movable Type | 2026-12-23 | 0.01172 | 69.28% | Unknown |
-| `CVE-2026-156442` | Quantum / CatDV | 2026-12-23 | 0.00868 | 60.73% | Unknown |
-| `CVE-2026-138442` | ServiceNow / ServiceNow AI Platform | 2026-12-22 | 0.02836 | 87.45% | Unknown |
-| `CVE-2026-145459` | Apple / iOS and iPadOS | 2026-12-22 | 0.00574 | 49.02% | Unknown |
-| `CVE-2026-146888` | Mitel / MiCollab | 2026-12-18 | 0.03843 | 90.73% | Unknown |
-| `CVE-2026-152079` | Acronis / Acronis Backup | 2026-12-18 | 0.03462 | 89.72% | Unknown |
+| `CVE-2026-125615` | Six Apart / Movable Type | 2026-12-23 | 0.82460 | 99.68% | Unknown |
+| `CVE-2026-156441` | Quantum / CatDV | 2026-12-23 | 0.01624 | 77.60% | Unknown |
+| `CVE-2026-144980` | Six Apart / Movable Type | 2026-12-23 | 0.01298 | 72.12% | Unknown |
+| `CVE-2026-156442` | Quantum / CatDV | 2026-12-23 | 0.01143 | 68.55% | Unknown |
+| `CVE-2026-138442` | ServiceNow / ServiceNow AI Platform | 2026-12-22 | 0.03128 | 88.63% | Unknown |
+| `CVE-2026-145459` | Apple / iOS and iPadOS | 2026-12-22 | 0.01835 | 80.22% | Unknown |
+| `CVE-2026-146888` | Mitel / MiCollab | 2026-12-18 | 0.03843 | 90.74% | Unknown |
+| `CVE-2026-152079` | Acronis / Acronis Backup | 2026-12-18 | 0.03462 | 89.73% | Unknown |
 | `CVE-2026-146859` | Mitel / MiCollab | 2026-12-18 | 0.03163 | 88.75% | Unknown |
 | `CVE-2026-155112` | Mitel / MiCollab | 2026-12-18 | 0.03128 | 88.62% | Unknown |
 
