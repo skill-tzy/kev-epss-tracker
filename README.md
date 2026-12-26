@@ -2,7 +2,7 @@
 
 Automated daily snapshot combining the [CISA Known Exploited Vulnerabilities (KEV)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) catalog with [FIRST EPSS](https://www.first.org/epss/) exploitation probability scores.
 
-> Last updated: **2026-12-26 02:29 WIB** | KEV Catalog Version: `2026.12.23` (released `2026-12-23T17:48:01.4745Z`)
+> Last updated: **2026-12-27 01:30 WIB** | KEV Catalog Version: `2026.12.23` (released `2026-12-23T17:48:01.4745Z`)
 
 ## Snapshot Summary
 
@@ -10,24 +10,24 @@ Automated daily snapshot combining the [CISA Known Exploited Vulnerabilities (KE
 | --- | --- |
 | Total KEV CVEs | **1867** |
 | New KEV CVEs (vs previous run) | **0** |
-| EPSS Score Changes (>= 0.0001) | **26** |
+| EPSS Score Changes (>= 0.0001) | **257** |
 | Known Ransomware Campaign Use | **366** |
-| High EPSS (>= 0.50) | **975** |
+| High EPSS (>= 0.50) | **984** |
 
 ## 10 Most Recently Added KEV Entries
 
 | CVE ID | Vendor / Product | Date Added | EPSS | Percentile | Ransomware |
 | --- | --- | --- | --- | --- | --- |
-| `CVE-2026-125615` | Six Apart / Movable Type | 2026-12-23 | 0.82460 | 99.68% | Unknown |
-| `CVE-2026-156441` | Quantum / CatDV | 2026-12-23 | 0.01624 | 77.60% | Unknown |
-| `CVE-2026-144980` | Six Apart / Movable Type | 2026-12-23 | 0.01298 | 72.12% | Unknown |
-| `CVE-2026-156442` | Quantum / CatDV | 2026-12-23 | 0.01143 | 68.55% | Unknown |
-| `CVE-2026-138442` | ServiceNow / ServiceNow AI Platform | 2026-12-22 | 0.03128 | 88.63% | Unknown |
-| `CVE-2026-145459` | Apple / iOS and iPadOS | 2026-12-22 | 0.01835 | 80.22% | Unknown |
-| `CVE-2026-146888` | Mitel / MiCollab | 2026-12-18 | 0.03843 | 90.74% | Unknown |
-| `CVE-2026-152079` | Acronis / Acronis Backup | 2026-12-18 | 0.03462 | 89.73% | Unknown |
-| `CVE-2026-146859` | Mitel / MiCollab | 2026-12-18 | 0.03163 | 88.75% | Unknown |
-| `CVE-2026-155112` | Mitel / MiCollab | 2026-12-18 | 0.03128 | 88.62% | Unknown |
+| `CVE-2026-125615` | Six Apart / Movable Type | 2026-12-23 | 0.82460 | 99.67% | Unknown |
+| `CVE-2026-156441` | Quantum / CatDV | 2026-12-23 | 0.01624 | 77.57% | Unknown |
+| `CVE-2026-144980` | Six Apart / Movable Type | 2026-12-23 | 0.01298 | 72.07% | Unknown |
+| `CVE-2026-156442` | Quantum / CatDV | 2026-12-23 | 0.01143 | 68.48% | Unknown |
+| `CVE-2026-138442` | ServiceNow / ServiceNow AI Platform | 2026-12-22 | 0.03327 | 89.30% | Unknown |
+| `CVE-2026-145459` | Apple / iOS and iPadOS | 2026-12-22 | 0.01835 | 80.19% | Unknown |
+| `CVE-2026-146859` | Mitel / MiCollab | 2026-12-18 | 0.05560 | 93.27% | Unknown |
+| `CVE-2026-146888` | Mitel / MiCollab | 2026-12-18 | 0.03843 | 90.72% | Unknown |
+| `CVE-2026-152079` | Acronis / Acronis Backup | 2026-12-18 | 0.03171 | 88.77% | Unknown |
+| `CVE-2026-155112` | Mitel / MiCollab | 2026-12-18 | 0.03128 | 88.61% | Unknown |
 
 ## Top 10 Highest EPSS in KEV
 

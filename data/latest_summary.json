@@ -1,9 +1,9 @@
 {
-  "updated_wib": "2026-12-26 02:29",
+  "updated_wib": "2026-12-27 01:30",
   "catalog_version": "2026.12.23",
   "total_kev": 1867,
   "new_cves_count": 0,
-  "epss_changed_count": 26,
+  "epss_changed_count": 257,
   "latest_5": [
     {
       "cve_id": "CVE-2026-125615",
@@ -14,8 +14,8 @@
       "due_date": "2026-12-26",
       "known_ransomware": "Unknown",
       "epss": 0.8246,
-      "percentile": 0.99676,
-      "epss_date": "2026-12-25"
+      "percentile": 0.99675,
+      "epss_date": "2026-12-26"
     },
     {
       "cve_id": "CVE-2026-156441",
@@ -26,8 +26,8 @@
       "due_date": "2026-12-26",
       "known_ransomware": "Unknown",
       "epss": 0.01624,
-      "percentile": 0.77597,
-      "epss_date": "2026-12-25"
+      "percentile": 0.7757,
+      "epss_date": "2026-12-26"
     },
     {
       "cve_id": "CVE-2026-144980",
@@ -38,8 +38,8 @@
       "due_date": "2026-12-26",
       "known_ransomware": "Unknown",
       "epss": 0.01298,
-      "percentile": 0.72121,
-      "epss_date": "2026-12-25"
+      "percentile": 0.72072,
+      "epss_date": "2026-12-26"
     },
     {
       "cve_id": "CVE-2026-156442",
@@ -50,8 +50,8 @@
       "due_date": "2026-12-26",
       "known_ransomware": "Unknown",
       "epss": 0.01143,
-      "percentile": 0.68546,
-      "epss_date": "2026-12-25"
+      "percentile": 0.68479,
+      "epss_date": "2026-12-26"
     },
     {
       "cve_id": "CVE-2026-138442",
@@ -61,9 +61,9 @@
       "date_added": "2026-12-22",
       "due_date": "2026-12-25",
       "known_ransomware": "Unknown",
-      "epss": 0.03128,
-      "percentile": 0.88626,
-      "epss_date": "2026-12-25"
+      "epss": 0.03327,
+      "percentile": 0.89301,
+      "epss_date": "2026-12-26"
     }
   ]
 }
